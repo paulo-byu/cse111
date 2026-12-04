@@ -11,16 +11,34 @@ CSE 111 Proposta para um Programa Escolhido pelo Estudante
 
 1. Qual é o título do seu programa?
 
+    Calculando Raízes
+
 2. Que problema do mundo real o seu programa vai abordar ou ajudar a resolver?
+
+    Grandes dificuldades do ensino médio em matemática, é organizar os parâmetros
+    de uma equação de 2o grau, calcular suas raízes e visualizar seu comportamento.
+    Este programa pretende ajudar nestes aspectos, mostrando a influência da escolha
+    dos parâmetros iniciais na construção do gráfico.
 
 3. O que você aprenderá ao desenvolver este programa?
 
+    Aprender interface gráfica e a trabalhar com construção de gráficos
+    (lidar com dados).
+
 4. Quais módulos Python o seu programa usará?
+
+    csv, datetime, math, matplotlib, pytest, random e tkinter.
 
     (Alguns exemplos são: csv, datetime, functools, matplotlib, math,
     pandas, pytest, random, requests e tkinter.)
 
 5.Liste os nomes das funções de que você precisará.
+
+    recebe_parametros: Recebe os parâmetros.
+    calcula_delta: Calcula o delta da equação.
+    verifica_quantidade_raizes: Verifica quantidade de raízes reais.
+    calcula_vertice: Calcula o vértice da equação de 2o grau.
+    calcula_raizes: Calcula as raízes reais.
 
     (Lembre-se de que as funções mais reutilizáveis não obtêm entrada do usuário
     nem imprimem resultados; em vez disso, recebem parâmetros e retornam um resultado.
@@ -34,4 +52,11 @@ CSE 111 Proposta para um Programa Escolhido pelo Estudante
     receber parâmetros e retornar um resultado.)
 
 6. Liste os nomes das funções de teste que você escreverá.
-11111111111111111111111
+
+    test_calcula_delta
+    test_verifica_quantidade_raizes
+    test_calcula_vertice
+    test_calcula_raizes
+
+    Observação: Talvez algum teste não seja necessário pelos dados já serem
+    validados por outro teste.
