@@ -1,4 +1,4 @@
-"""Verifique se as funções do calculando_raizes funcionam."""
+"""Verifica se as funções do calculando_raizes funcionam."""
 
 from calculando_raizes import calcula_delta, verifica_quantidade_raizes, calcula_vertice, calcula_raizes
 import pytest
